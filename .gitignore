@@ -1,0 +1,35 @@
+# RTL & Simulation artifacts
+*.vcd
+*.vvp
+*.out
+a.out
+sim
+*.lxt
+*.lxt2
+*.fst
+*.log
+*.jou
+*.pb
+xsim.dir/
+
+# Embedded / C / Firmware build artifacts
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# PCB / CAD temporary & backup files
+*-backups/
+*.lck
+fp-info-cache
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
